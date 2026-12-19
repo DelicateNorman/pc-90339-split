@@ -1,0 +1,8 @@
+python3 -I -B submission/exact.py
+trace Jacobian rank 6 six-direction determinant -768/25
+two non-hollow tests and two exclusion POVMs passed
+quaternionic example: ranks 12 13
+inverse cross block Hermitian / not Hermitian 35 40
+
+python3 -I -B submission/protocol.py
+100 triples per phase regime; 3400 residuals below 1e-9
